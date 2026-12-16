@@ -1,6 +1,6 @@
 {
   "name": "Accessibility",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "ebe1.kenobi",
   "description": "Accessibility: a thick outline in the player colour around each archer, a permanent P1-P8 label, and a colorblind-safe palette.",
   "dll": "TFModFortRiseAccessibility.dll",
@@ -9,5 +9,10 @@
       "name": "FortRise",
       "version": "5.3.3"
     }
-  ]
+  ],
+  "update": {
+    "gamebanana": {
+      "id": 757998
+    }
+  }
 }
